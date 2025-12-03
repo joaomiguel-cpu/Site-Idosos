@@ -1,0 +1,135 @@
+body {
+	
+  font-weight: 400;
+  font-style: normal;
+	margin: 0;
+	padding: 0;
+	color: F0FFF;
+}
+header{
+	background-color: #3CB371;
+	text-align: center;
+}
+div.container {
+	max-width: 1800px;
+	margin: 0 auto;
+	padding: 10px;
+}
+div.conteudo {
+	width: 1000px;
+	background: rgba(224, 255, 255, 0.7);
+	margin: 0 auto;
+	border-radius: 15px;
+	border: 1px solid black;
+}
+div.audio {
+	text-align: center;
+}
+div.imagem {
+	text-align: center;
+}
+
+h1 {
+	color:#000000; 
+	font-size: 34px;
+	text-align: center;
+}
+p {
+	color: #000000;
+	font-size: 19px;
+	text-align: center;
+}
+p.texto{
+	color: #000000;
+	text-align: center;
+}
+h2 {
+	text-align: center;
+}
+footer {
+	background-color: #3CB371;
+	text-align: center;
+	bottom: 0;
+	width: 100%;
+}
+footer p {
+	margin-top: 0;
+	margin-bottom: 0;
+	padding: 5px 0;
+}
+nav.menu ul {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	display: flex;
+	background-color:#2A9C91;;
+}
+nav.menu li{
+	margin: 0;
+	width: 100%;
+	text-align: center;
+}
+
+nav.menu a {
+	display: block;
+	padding: 15px 28px;
+	color: #ffe842;
+	text-decoration: none;
+}
+nav.menu a:hover {
+	background-color:#216163;
+	color:  #b5dfee;
+}
+
+img.imgem{
+	width: 50%;
+}
+
+div.slideshow-container{
+	
+	position: relative;
+	margin: auto;
+}
+
+div.meuSlides{
+	display: none;
+	text-align: center;
+}
+
+.anterior, .proximo {
+	cursor: pointer;
+	position: absolute;
+	top: 50%;
+	width: auto;
+	margin-top: -22px;
+	padding: 16px;
+	color: #ffffff;
+	font-weight: bold;
+	font-size: 18px;
+}
+
+.proximo {
+	right: 0;
+	border-radius: 3px 0 0 3px;
+}
+
+.anterior:hover, .proximo:hover {
+	background-color: rgba(0, 0, 0, 0.8);
+}
+
+div.pontos {
+	text-align: center;
+}
+span.ponto {
+	cursor: pointer;
+	height: 15px;
+	width: 15px;
+	margin: 0.2px;
+	background-color: #bbbbbb;
+	border-radius: 50%;
+	display: inline-block;
+}
+
+.ativo, span.ponto:hover {
+	background-color: #717171;
+}
